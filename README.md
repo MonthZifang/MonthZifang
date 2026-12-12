@@ -75,8 +75,8 @@
 
 | 项目 | 简介 | 语言 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | --- |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 0 | 426 KB | 2026-12-12 |
 | **[MonthZifang](https://github.com/MonthZifang/MonthZifang)** | — | — | 1 | 6.9 MB | 2026-12-12 |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 0 | 426 KB | 2026-12-12 |
 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 14.3 MB | 2026-12-12 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 0 | 276 KB | 2026-12-01 |
@@ -123,8 +123,8 @@
 
 ### 🕒 最近更新
 
-- `2026-12-12` **[analyze](https://github.com/MonthZifang/analyze)** — — 
 - `2026-12-12` **[MonthZifang](https://github.com/MonthZifang/MonthZifang)** — — 
+- `2026-12-12` **[analyze](https://github.com/MonthZifang/analyze)** — — 
 - `2026-12-12` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
 - `2026-12-10` **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** — MindustryMCP 
 - `2026-12-01` **[MindustryServerList](https://github.com/MonthZifang/MindustryServerList)** — — 
