@@ -56,9 +56,10 @@
 
 </div>
 
-## 📦 项目索引 · Projects
+> **26** 个仓库（原创 18 · 派生 8）· **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **6**
 
-> 共 **26** 个仓库（原创 18 · 派生 8）· 累计 **106** stars · 主力语言 Java / Python / TypeScript / … · 近 30 天有更新 **6** 个仓库
+<details>
+<summary>📦 展开全部 26 个项目</summary>
 
 ### ⭐ 精选项目
 
@@ -75,8 +76,8 @@
 
 | 项目 | 简介 | 语言 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | --- |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 0 | 426 KB | 2026-12-12 |
-| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 14.3 MB | 2026-12-12 |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 0 | 467 KB | 2026-12-12 |
+| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 15.8 MB | 2026-12-12 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 0 | 276 KB | 2026-12-01 |
 | **[Resow](https://github.com/MonthZifang/Resow)** | mc自动补种server | Java | 0 | 75 KB | 2026-11-23 |
@@ -111,11 +112,11 @@
 
 | 语言 | 仓库数 | 代码体量 |
 | --- | ---: | ---: |
-| Java | 3 | 72.3 MB (67%) |
-| Python | 3 | 14.7 MB (14%) |
+| Java | 3 | 72.3 MB (66%) |
+| Python | 3 | 16.2 MB (15%) |
 | TypeScript | 3 | 14.3 MB (13%) |
 | CSS | 1 | 6.2 MB (6%) |
-| Rust | 2 | 565 KB (1%) |
+| Rust | 2 | 606 KB (1%) |
 | Makefile | 1 | 33 KB (0%) |
 | HTML | 1 | 8 KB (0%) |
 | Dockerfile | 1 | 2 KB (0%) |
@@ -129,6 +130,7 @@
 - `2026-12-01` **[mcc](https://github.com/MonthZifang/mcc)** — — 
 - `2026-11-23` **[Resow](https://github.com/MonthZifang/Resow)** — mc自动补种server 
 
+</details>
 <!-- profile:auto-end -->
 
 ---
