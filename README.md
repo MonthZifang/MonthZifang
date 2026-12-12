@@ -58,7 +58,7 @@
 
 ## 📦 项目索引 · Projects
 
-> 共 **27** 个仓库（原创 19 · 派生 8）· 累计 **107** stars · 主力语言 Java / Python / TypeScript / … · 近 30 天有更新 **7** 个仓库
+> 共 **26** 个仓库（原创 18 · 派生 8）· 累计 **106** stars · 主力语言 Java / Python / TypeScript / … · 近 30 天有更新 **6** 个仓库
 
 ### ⭐ 精选项目
 
@@ -66,16 +66,15 @@
 | --- | --- | --- | ---: | --- |
 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | Mindustry-YF 是魔改原版的服务端提供了更方便的管理接口 | Java | 104 | 2026-09-13 |
 | **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | — | — | 1 | 2026-05-31 |
-| **[MonthZifang](https://github.com/MonthZifang/MonthZifang)** | — | — | 1 | 2026-12-12 |
 | **[Photo-album](https://github.com/MonthZifang/Photo-album)** | 用来保证图片归属权 | — | 0 | 2025-09-19 |
 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 2026-12-12 |
 | **[monthzifang-LogIn](https://github.com/MonthZifang/monthzifang-LogIn)** | 更好的登录页面 | CSS | 0 | 2025-10-09 |
+| **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 为企业用户提供更好更优质更精简更美观更方便的opwrt普通用户也可以使用更美观更方便 | TypeScript | 0 | 2026-10-17 |
 
-### 🧩 原创项目（19）
+### 🧩 原创项目（18）
 
 | 项目 | 简介 | 语言 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | --- |
-| **[MonthZifang](https://github.com/MonthZifang/MonthZifang)** | — | — | 1 | 6.9 MB | 2026-12-12 |
 | **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 0 | 426 KB | 2026-12-12 |
 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 14.3 MB | 2026-12-12 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 0 | 139 KB | 2026-12-10 |
@@ -123,12 +122,12 @@
 
 ### 🕒 最近更新
 
-- `2026-12-12` **[MonthZifang](https://github.com/MonthZifang/MonthZifang)** — — 
 - `2026-12-12` **[analyze](https://github.com/MonthZifang/analyze)** — — 
 - `2026-12-12` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
 - `2026-12-10` **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** — MindustryMCP 
 - `2026-12-01` **[MindustryServerList](https://github.com/MonthZifang/MindustryServerList)** — — 
 - `2026-12-01` **[mcc](https://github.com/MonthZifang/mcc)** — — 
+- `2026-11-23` **[Resow](https://github.com/MonthZifang/Resow)** — mc自动补种server 
 
 <!-- profile:auto-end -->
 
