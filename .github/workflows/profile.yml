@@ -1,0 +1,52 @@
+name: Refresh profile index
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'   # every 6 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Checkout analyser
+        uses: actions/checkout@v4
+        with:
+          repository: MonthZifang/analyze
+          path: analyzer
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Regenerate project index
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cargo run --quiet --manifest-path analyzer/Cargo.toml -- \
+            --profile MonthZifang \
+            --out assets \
+            --inject README.md \
+            --svg-url "https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/profile.svg"
+          test -s assets/profile.svg || { echo "profile.svg missing"; exit 1; }
+          test -s assets/profile.json || { echo "profile.json missing"; exit 1; }
+          echo "projects: $(python3 -c 'import json;print(len(json.load(open("assets/profile.json"))["repos"]))')"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/profile.svg assets/profile.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh project index"
+            git push
+          else
+            echo "no changes"
+          fi
