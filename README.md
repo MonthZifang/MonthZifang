@@ -18,9 +18,6 @@
 ---
 
 <p align="center">
-  <a href="https://space.bilibili.com/3493277871377082">
-    <img src="https://img.shields.io/badge/哔哩哔哩-MonthZifang-0080FF?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili">
-  </a>
   <a href="https://github.com/MonthZifang">
     <img src="https://img.shields.io/badge/GitHub-MonthZifang-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
@@ -28,9 +25,6 @@
     <img src="https://img.shields.io/badge/Email-MonthZifang@outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Outlook">
   </a>
 </p>
-
----
-
 
 ---
 
@@ -56,82 +50,7 @@
 
 </div>
 
-> **26** 个仓库（原创 18 · 派生 8）· **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **6**
 
-<details>
-<summary>📦 展开全部 26 个项目</summary>
-
-### ⭐ 精选项目
-
-| 项目 | 简介 | 语言 | Stars | 最近更新 |
-| --- | --- | --- | ---: | --- |
-| **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | Mindustry-YF 是魔改原版的服务端提供了更方便的管理接口 | Java | 104 | 2026-09-13 |
-| **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | — | — | 1 | 2026-05-31 |
-| **[Photo-album](https://github.com/MonthZifang/Photo-album)** | 用来保证图片归属权 | — | 0 | 2025-09-19 |
-| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 2026-12-12 |
-| **[monthzifang-LogIn](https://github.com/MonthZifang/monthzifang-LogIn)** | 更好的登录页面 | CSS | 0 | 2025-10-09 |
-| **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 为企业用户提供更好更优质更精简更美观更方便的opwrt普通用户也可以使用更美观更方便 | TypeScript | 0 | 2026-10-17 |
-
-### 🧩 原创项目（18）
-
-| 项目 | 简介 | 语言 | Stars | 大小 | 最近更新 |
-| --- | --- | --- | ---: | ---: | --- |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 0 | 467 KB | 2026-12-12 |
-| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 15.8 MB | 2026-12-12 |
-| **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 0 | 139 KB | 2026-12-10 |
-| **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 0 | 276 KB | 2026-12-01 |
-| **[Resow](https://github.com/MonthZifang/Resow)** | mc自动补种server | Java | 0 | 75 KB | 2026-11-23 |
-| **[achievement-farm-2](https://github.com/MonthZifang/achievement-farm-2)** | Auto-unlock GitHub achievements via Actions… | HTML | 0 | 8 KB | 2026-11-07 |
-| **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 为企业用户提供更好更优质更精简更美观更方便的opwrt普通用户也可以使用更美观更方便 | TypeScript | 0 | 1.8 MB | 2026-10-17 |
-| **[Guess-the-Drawing](https://github.com/MonthZifang/Guess-the-Drawing)** | — | TypeScript | 0 | 507 KB | 2026-10-04 |
-| **[yueyue](https://github.com/MonthZifang/yueyue)** | — | TypeScript | 0 | 12.0 MB | 2026-09-30 |
-| **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | Mindustry-YF 是魔改原版的服务端提供了更方便的管理接口 | Java | 104 | 72.1 MB | 2026-09-13 |
-| **[docker-ubuntu-YF](https://github.com/MonthZifang/docker-ubuntu-YF)** | — | Dockerfile | 0 | 2 KB | 2026-08-31 |
-| **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | — | — | 1 | 14.7 MB | 2026-05-31 |
-| **[go-mdt-Business](https://github.com/MonthZifang/go-mdt-Business)** | 用于够语言服务端业务下发状态以及业务下发内容等等 | — | 0 | 0 KB | 2026-04-01 |
-| **[Mindustry--Response](https://github.com/MonthZifang/Mindustry--Response)** | 他是一个服务端插件 | — | 0 | 14 KB | 2026-02-28 |
-| **[mindustry-YZF-mod-YF](https://github.com/MonthZifang/mindustry-YZF-mod-YF)** | Mindustry-server/客户端插件 | Java | 0 | 78 KB | 2025-11-27 |
-| **[test](https://github.com/MonthZifang/test)** | — | — | 0 | 756 KB | 2025-11-05 |
-| **[monthzifang-LogIn](https://github.com/MonthZifang/monthzifang-LogIn)** | 更好的登录页面 | CSS | 0 | 6.2 MB | 2025-10-09 |
-| **[Photo-album](https://github.com/MonthZifang/Photo-album)** | 用来保证图片归属权 | — | 0 | 60.5 MB | 2025-09-19 |
-
-### 🍴 派生项目（8）
-
-| 项目 | 简介 | 语言 | 最近更新 |
-| --- | --- | --- | --- |
-| [MindustryServerList](https://github.com/MonthZifang/MindustryServerList) | — | — | 2026-12-01 |
-| [achievement-farm](https://github.com/MonthZifang/achievement-farm) | Auto-unlock GitHub achievements (Pull S… | Makefile | 2026-11-07 |
-| [Blive_DGLAB](https://github.com/MonthZifang/Blive_DGLAB) | 哔哩哔哩 x 郊狼 | Python | 2026-08-24 |
-| [freemail](https://github.com/MonthZifang/freemail) | Cloudflare 域名邮箱系统 临时邮箱系统 domain mail te… | — | 2026-04-02 |
-| [moemail](https://github.com/MonthZifang/moemail) | A cute temporary email service built wi… | — | 2026-03-30 |
-| [wiki-generator](https://github.com/MonthZifang/wiki-generator) | Generates pages for the Mindustry wiki | — | 2026-02-24 |
-| [Mindustry](https://github.com/MonthZifang/Mindustry) | The automation tower defense RTS | — | 2026-02-23 |
-| [Dress](https://github.com/MonthZifang/Dress) | 好耶 是女装 \| 备份·接受PR | — | 2026-02-15 |
-
-### 🗂️ 语言分布
-
-| 语言 | 仓库数 | 代码体量 |
-| --- | ---: | ---: |
-| Java | 3 | 72.3 MB (66%) |
-| Python | 3 | 16.2 MB (15%) |
-| TypeScript | 3 | 14.3 MB (13%) |
-| CSS | 1 | 6.2 MB (6%) |
-| Rust | 2 | 606 KB (1%) |
-| Makefile | 1 | 33 KB (0%) |
-| HTML | 1 | 8 KB (0%) |
-| Dockerfile | 1 | 2 KB (0%) |
-
-### 🕒 最近更新
-
-- `2026-12-12` **[analyze](https://github.com/MonthZifang/analyze)** — — 
-- `2026-12-12` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
-- `2026-12-10` **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** — MindustryMCP 
-- `2026-12-01` **[MindustryServerList](https://github.com/MonthZifang/MindustryServerList)** — — 
-- `2026-12-01` **[mcc](https://github.com/MonthZifang/mcc)** — — 
-- `2026-11-23` **[Resow](https://github.com/MonthZifang/Resow)** — mc自动补种server 
-
-</details>
-<!-- profile:auto-end -->
 
 ---
 
