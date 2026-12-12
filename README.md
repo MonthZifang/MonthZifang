@@ -70,7 +70,7 @@
 
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 22 | 0 | 467 KB | 2026-12-12 |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 22 | 0 | 552 KB | 2026-12-12 |
 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 774 | 0 | 15.8 MB | 2026-12-12 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 110 | 0 | 276 KB | 2026-12-01 |
@@ -125,7 +125,7 @@
 | Python | 3 | 16.2 MB (15%) |
 | TypeScript | 3 | 14.3 MB (13%) |
 | CSS | 1 | 6.2 MB (6%) |
-| Rust | 2 | 606 KB (1%) |
+| Rust | 2 | 691 KB (1%) |
 | Makefile | 1 | 33 KB (0%) |
 | HTML | 1 | 8 KB (0%) |
 | Dockerfile | 1 | 2 KB (0%) |
