@@ -59,7 +59,7 @@
 </div>
 
 <details>
-<summary>📦 展开全部 27 个项目</summary>
+<summary>📊 更多图表样式（柱状图 · 5–8 轴）</summary>
 
 <div align="center">
 
@@ -80,6 +80,11 @@
 ![活动构成 8 轴](https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/activity-8.svg)
 
 </div>
+
+</details>
+
+<details>
+<summary>📦 展开全部 27 个项目</summary>
 
 ### ⭐ 精选项目
 
