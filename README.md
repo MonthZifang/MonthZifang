@@ -50,10 +50,22 @@
 
 </div>
 
-> **26** 个仓库（原创 18 · 派生 8）· **3688** 次提交 · **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **6**
+> **27** 个仓库（原创 18 · 派生 9）· **3694** 次提交 · **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **7**
+
+<div align="center">
+
+![活动构成](https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/activity.svg)
+
+</div>
 
 <details>
-<summary>📦 展开全部 26 个项目</summary>
+<summary>📦 展开全部 27 个项目</summary>
+
+<div align="center">
+
+![活动构成柱状](https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/contribution.svg)
+
+</div>
 
 ### ⭐ 精选项目
 
@@ -70,8 +82,8 @@
 
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 892 | 0 | 64.0 MB | 2026-12-14 |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 25 | 0 | 600 KB | 2026-12-13 |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 26 | 0 | 611 KB | 2026-12-14 |
+| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 897 | 0 | 66.3 MB | 2026-12-14 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 110 | 0 | 276 KB | 2026-12-01 |
 | **[Resow](https://github.com/MonthZifang/Resow)** | mc自动补种server | Java | 7 | 0 | 75 KB | 2026-11-23 |
@@ -89,10 +101,11 @@
 | **[monthzifang-LogIn](https://github.com/MonthZifang/monthzifang-LogIn)** | 更好的登录页面 | CSS | 3 | 0 | 6.2 MB | 2025-10-09 |
 | **[Photo-album](https://github.com/MonthZifang/Photo-album)** | 用来保证图片归属权 | — | 6 | 0 | 60.5 MB | 2025-09-19 |
 
-### 🍴 派生项目（8）
+### 🍴 派生项目（9）
 
 | 项目 | 简介 | 语言 | 最近更新 |
 | --- | --- | --- | --- |
+| [Lophine](https://github.com/MonthZifang/Lophine) | 旨在 Folia 上实现更多生电的内容以及更多的功能 | — | 2026-12-14 |
 | [MindustryServerList](https://github.com/MonthZifang/MindustryServerList) | — | — | 2026-12-01 |
 | [achievement-farm](https://github.com/MonthZifang/achievement-farm) | Auto-unlock GitHub achievements (Pull S… | Makefile | 2026-11-07 |
 | [Blive_DGLAB](https://github.com/MonthZifang/Blive_DGLAB) | 哔哩哔哩 x 郊狼 | Python | 2026-08-24 |
@@ -107,11 +120,11 @@
 | 排名 | 项目 | 提交次数 | 语言 |
 | ---: | --- | ---: | --- |
 | 1 | **[test](https://github.com/MonthZifang/test)** | 2529 | — |
-| 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 892 | Python |
+| 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 897 | Python |
 | 3 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
 | 4 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
 | 5 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
-| 6 | **[analyze](https://github.com/MonthZifang/analyze)** | 25 | Rust |
+| 6 | **[analyze](https://github.com/MonthZifang/analyze)** | 26 | Rust |
 | 7 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
 | 8 | **[achievement-farm-2](https://github.com/MonthZifang/achievement-farm-2)** | 15 | HTML |
 | 9 | **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | 11 | — |
@@ -121,23 +134,23 @@
 
 | 语言 | 仓库数 | 代码体量 |
 | --- | ---: | ---: |
-| Java | 3 | 72.3 MB (46%) |
-| Python | 3 | 64.3 MB (41%) |
+| Java | 3 | 72.3 MB (45%) |
+| Python | 3 | 66.7 MB (42%) |
 | TypeScript | 3 | 14.3 MB (9%) |
 | CSS | 1 | 6.2 MB (4%) |
-| Rust | 2 | 739 KB (0%) |
+| Rust | 2 | 750 KB (0%) |
 | Makefile | 1 | 33 KB (0%) |
 | HTML | 1 | 8 KB (0%) |
 | Dockerfile | 1 | 2 KB (0%) |
 
 ### 🕒 最近更新
 
+- `2026-12-14` **[analyze](https://github.com/MonthZifang/analyze)** — — 
+- `2026-12-14` **[Lophine](https://github.com/MonthZifang/Lophine)** — 旨在 Folia 上实现更多生电的内容以及更多的功能 
 - `2026-12-14` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
-- `2026-12-13` **[analyze](https://github.com/MonthZifang/analyze)** — — 
 - `2026-12-10` **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** — MindustryMCP 
 - `2026-12-01` **[MindustryServerList](https://github.com/MonthZifang/MindustryServerList)** — — 
 - `2026-12-01` **[mcc](https://github.com/MonthZifang/mcc)** — — 
-- `2026-11-23` **[Resow](https://github.com/MonthZifang/Resow)** — mc自动补种server 
 
 </details>
 <!-- profile:auto-end -->
