@@ -50,7 +50,7 @@
 
 </div>
 
-> **27** 个仓库（原创 18 · 派生 9）· **3695** 次提交 · **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **7**
+> **27** 个仓库（原创 18 · 派生 9）· **2798** 次提交 · **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **7**
 
 <div align="center">
 
@@ -59,7 +59,7 @@
 </div>
 
 <details>
-<summary>📦 展开全部 27 个项目</summary>
+<summary>📊 更多图表样式（柱状图 · 5–8 轴）</summary>
 
 <div align="center">
 
@@ -81,6 +81,11 @@
 
 </div>
 
+</details>
+
+<details>
+<summary>📦 展开全部 27 个项目</summary>
+
 ### ⭐ 精选项目
 
 | 项目 | 简介 | 语言 | Stars | 最近更新 |
@@ -97,7 +102,7 @@
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
 | **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 27 | 0 | 639 KB | 2026-12-14 |
-| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 897 | 0 | 66.3 MB | 2026-12-14 |
+| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 0 | 66.3 MB | 2026-12-14 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 110 | 0 | 276 KB | 2026-12-01 |
 | **[Resow](https://github.com/MonthZifang/Resow)** | mc自动补种server | Java | 7 | 0 | 75 KB | 2026-11-23 |
@@ -134,15 +139,15 @@
 | 排名 | 项目 | 提交次数 | 语言 |
 | ---: | --- | ---: | --- |
 | 1 | **[test](https://github.com/MonthZifang/test)** | 2529 | — |
-| 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 897 | Python |
-| 3 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
-| 4 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
-| 5 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
-| 6 | **[analyze](https://github.com/MonthZifang/analyze)** | 27 | Rust |
-| 7 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
-| 8 | **[achievement-farm-2](https://github.com/MonthZifang/achievement-farm-2)** | 15 | HTML |
-| 9 | **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | 11 | — |
-| 10 | **[Resow](https://github.com/MonthZifang/Resow)** | 7 | Java |
+| 2 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
+| 3 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
+| 4 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
+| 5 | **[analyze](https://github.com/MonthZifang/analyze)** | 27 | Rust |
+| 6 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
+| 7 | **[achievement-farm-2](https://github.com/MonthZifang/achievement-farm-2)** | 15 | HTML |
+| 8 | **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | 11 | — |
+| 9 | **[Resow](https://github.com/MonthZifang/Resow)** | 7 | Java |
+| 10 | **[Photo-album](https://github.com/MonthZifang/Photo-album)** | 6 | — |
 
 ### 🗂️ 语言分布
 
