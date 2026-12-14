@@ -50,7 +50,7 @@
 
 </div>
 
-> **27** 个仓库（原创 18 · 派生 9）· **3694** 次提交 · **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **7**
+> **27** 个仓库（原创 18 · 派生 9）· **3695** 次提交 · **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **7**
 
 <div align="center">
 
@@ -64,6 +64,20 @@
 <div align="center">
 
 ![活动构成柱状](https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/contribution.svg)
+
+</div>
+
+#### 多轴活动图（5–8 轴）
+
+<div align="center">
+
+![活动构成 5 轴](https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/activity-5.svg)
+
+![活动构成 6 轴](https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/activity-6.svg)
+
+![活动构成 7 轴](https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/activity-7.svg)
+
+![活动构成 8 轴](https://raw.githubusercontent.com/MonthZifang/MonthZifang/main/assets/activity-8.svg)
 
 </div>
 
@@ -82,7 +96,7 @@
 
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 26 | 0 | 611 KB | 2026-12-14 |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 27 | 0 | 639 KB | 2026-12-14 |
 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 897 | 0 | 66.3 MB | 2026-12-14 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 110 | 0 | 276 KB | 2026-12-01 |
@@ -124,7 +138,7 @@
 | 3 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
 | 4 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
 | 5 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
-| 6 | **[analyze](https://github.com/MonthZifang/analyze)** | 26 | Rust |
+| 6 | **[analyze](https://github.com/MonthZifang/analyze)** | 27 | Rust |
 | 7 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
 | 8 | **[achievement-farm-2](https://github.com/MonthZifang/achievement-farm-2)** | 15 | HTML |
 | 9 | **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | 11 | — |
@@ -138,7 +152,7 @@
 | Python | 3 | 66.7 MB (42%) |
 | TypeScript | 3 | 14.3 MB (9%) |
 | CSS | 1 | 6.2 MB (4%) |
-| Rust | 2 | 750 KB (0%) |
+| Rust | 2 | 778 KB (0%) |
 | Makefile | 1 | 33 KB (0%) |
 | HTML | 1 | 8 KB (0%) |
 | Dockerfile | 1 | 2 KB (0%) |
