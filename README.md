@@ -50,7 +50,7 @@
 
 </div>
 
-> **26** 个仓库（原创 18 · 派生 8）· **3627** 次提交 · **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **6**
+> **26** 个仓库（原创 18 · 派生 8）· **3688** 次提交 · **106** stars · Java / Python / TypeScript / … · 近 30 天活跃 **6**
 
 <details>
 <summary>📦 展开全部 26 个项目</summary>
@@ -61,8 +61,8 @@
 | --- | --- | --- | ---: | --- |
 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | Mindustry-YF 是魔改原版的服务端提供了更方便的管理接口 | Java | 104 | 2026-09-13 |
 | **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | — | — | 1 | 2026-05-31 |
+| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 2026-12-14 |
 | **[Photo-album](https://github.com/MonthZifang/Photo-album)** | 用来保证图片归属权 | — | 0 | 2025-09-19 |
-| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 0 | 2026-12-13 |
 | **[monthzifang-LogIn](https://github.com/MonthZifang/monthzifang-LogIn)** | 更好的登录页面 | CSS | 0 | 2025-10-09 |
 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 为企业用户提供更好更优质更精简更美观更方便的opwrt普通用户也可以使用更美观更方便 | TypeScript | 0 | 2026-10-17 |
 
@@ -70,8 +70,8 @@
 
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 832 | 0 | 36.9 MB | 2026-12-13 |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 24 | 0 | 559 KB | 2026-12-12 |
+| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 892 | 0 | 64.0 MB | 2026-12-14 |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 25 | 0 | 600 KB | 2026-12-13 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 110 | 0 | 276 KB | 2026-12-01 |
 | **[Resow](https://github.com/MonthZifang/Resow)** | mc自动补种server | Java | 7 | 0 | 75 KB | 2026-11-23 |
@@ -107,11 +107,11 @@
 | 排名 | 项目 | 提交次数 | 语言 |
 | ---: | --- | ---: | --- |
 | 1 | **[test](https://github.com/MonthZifang/test)** | 2529 | — |
-| 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 832 | Python |
+| 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 892 | Python |
 | 3 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
 | 4 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
 | 5 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
-| 6 | **[analyze](https://github.com/MonthZifang/analyze)** | 24 | Rust |
+| 6 | **[analyze](https://github.com/MonthZifang/analyze)** | 25 | Rust |
 | 7 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
 | 8 | **[achievement-farm-2](https://github.com/MonthZifang/achievement-farm-2)** | 15 | HTML |
 | 9 | **[YUEYUEDAO-TECH](https://github.com/MonthZifang/YUEYUEDAO-TECH)** | 11 | — |
@@ -121,19 +121,19 @@
 
 | 语言 | 仓库数 | 代码体量 |
 | --- | ---: | ---: |
-| Java | 3 | 72.3 MB (55%) |
-| Python | 3 | 37.3 MB (29%) |
-| TypeScript | 3 | 14.3 MB (11%) |
-| CSS | 1 | 6.2 MB (5%) |
-| Rust | 2 | 698 KB (1%) |
+| Java | 3 | 72.3 MB (46%) |
+| Python | 3 | 64.3 MB (41%) |
+| TypeScript | 3 | 14.3 MB (9%) |
+| CSS | 1 | 6.2 MB (4%) |
+| Rust | 2 | 739 KB (0%) |
 | Makefile | 1 | 33 KB (0%) |
 | HTML | 1 | 8 KB (0%) |
 | Dockerfile | 1 | 2 KB (0%) |
 
 ### 🕒 最近更新
 
-- `2026-12-13` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
-- `2026-12-12` **[analyze](https://github.com/MonthZifang/analyze)** — — 
+- `2026-12-14` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
+- `2026-12-13` **[analyze](https://github.com/MonthZifang/analyze)** — — 
 - `2026-12-10` **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** — MindustryMCP 
 - `2026-12-01` **[MindustryServerList](https://github.com/MonthZifang/MindustryServerList)** — — 
 - `2026-12-01` **[mcc](https://github.com/MonthZifang/mcc)** — — 
