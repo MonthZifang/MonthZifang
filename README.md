@@ -50,7 +50,7 @@
 
 </div>
 
-> **28** 个仓库（原创 19 · 派生 9）· **4849** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **8**
+> **28** 个仓库（原创 19 · 派生 9）· **4864** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **8**
 
 <div align="center">
 
@@ -101,8 +101,8 @@
 
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 2041 | 1 | 16.1 MB | 2026-12-18 |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 34 | 0 | 837 KB | 2026-12-18 |
+| **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 2055 | 1 | 16.9 MB | 2026-12-18 |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 35 | 0 | 843 KB | 2026-12-18 |
 | **[dsh-swarm-governor](https://github.com/MonthZifang/dsh-swarm-governor)** | Goal-scoped swarm governor for DeepSeek Har… | JavaScript | 3 | 0 | 67 KB | 2026-12-17 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 110 | 0 | 276 KB | 2026-12-01 |
@@ -140,9 +140,9 @@
 | 排名 | 项目 | 提交次数 | 语言 |
 | ---: | --- | ---: | --- |
 | 1 | **[test](https://github.com/MonthZifang/test)** | 2529 | — |
-| 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 2041 | Python |
+| 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 2055 | Python |
 | 3 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
-| 4 | **[analyze](https://github.com/MonthZifang/analyze)** | 34 | Rust |
+| 4 | **[analyze](https://github.com/MonthZifang/analyze)** | 35 | Rust |
 | 5 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
 | 6 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
 | 7 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
@@ -154,11 +154,11 @@
 
 | 语言 | 仓库数 | 代码体量 |
 | --- | ---: | ---: |
-| Java | 3 | 72.3 MB (66%) |
-| Python | 3 | 16.4 MB (15%) |
+| Java | 3 | 72.3 MB (65%) |
+| Python | 3 | 17.3 MB (16%) |
 | TypeScript | 3 | 14.3 MB (13%) |
 | CSS | 1 | 6.2 MB (6%) |
-| Rust | 2 | 976 KB (1%) |
+| Rust | 2 | 982 KB (1%) |
 | JavaScript | 1 | 67 KB (0%) |
 | Makefile | 1 | 33 KB (0%) |
 | HTML | 1 | 8 KB (0%) |
