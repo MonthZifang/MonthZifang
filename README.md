@@ -50,7 +50,7 @@
 
 </div>
 
-> **28** 个仓库（原创 19 · 派生 9）· **4864** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **8**
+> **28** 个仓库（原创 19 · 派生 9）· **4865** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **8**
 
 <div align="center">
 
@@ -101,8 +101,8 @@
 
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 36 | 0 | 890 KB | 2026-12-18 |
 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 2055 | 1 | 16.9 MB | 2026-12-18 |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 35 | 0 | 843 KB | 2026-12-18 |
 | **[dsh-swarm-governor](https://github.com/MonthZifang/dsh-swarm-governor)** | Goal-scoped swarm governor for DeepSeek Har… | JavaScript | 3 | 0 | 67 KB | 2026-12-17 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 110 | 0 | 276 KB | 2026-12-01 |
@@ -142,7 +142,7 @@
 | 1 | **[test](https://github.com/MonthZifang/test)** | 2529 | — |
 | 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 2055 | Python |
 | 3 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
-| 4 | **[analyze](https://github.com/MonthZifang/analyze)** | 35 | Rust |
+| 4 | **[analyze](https://github.com/MonthZifang/analyze)** | 36 | Rust |
 | 5 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
 | 6 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
 | 7 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
@@ -158,7 +158,7 @@
 | Python | 3 | 17.3 MB (16%) |
 | TypeScript | 3 | 14.3 MB (13%) |
 | CSS | 1 | 6.2 MB (6%) |
-| Rust | 2 | 982 KB (1%) |
+| Rust | 2 | 1.0 MB (1%) |
 | JavaScript | 1 | 67 KB (0%) |
 | Makefile | 1 | 33 KB (0%) |
 | HTML | 1 | 8 KB (0%) |
@@ -166,8 +166,8 @@
 
 ### 🕒 最近更新
 
-- `2026-12-18` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
 - `2026-12-18` **[analyze](https://github.com/MonthZifang/analyze)** — — 
+- `2026-12-18` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
 - `2026-12-17` **[dsh-swarm-governor](https://github.com/MonthZifang/dsh-swarm-governor)** — Goal-scoped swarm governor for DeepSeek Harness: keeps N su… 
 - `2026-12-14` **[Lophine](https://github.com/MonthZifang/Lophine)** — 旨在 Folia 上实现更多生电的内容以及更多的功能 
 - `2026-12-10` **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** — MindustryMCP 
