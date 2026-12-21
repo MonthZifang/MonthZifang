@@ -50,7 +50,7 @@
 
 </div>
 
-> **28** 个仓库（原创 19 · 派生 9）· **4955** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **8**
+> **28** 个仓库（原创 19 · 派生 9）· **4956** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **8**
 
 <div align="center">
 
@@ -101,8 +101,8 @@
 
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 42 | 0 | 925 KB | 2026-12-21 |
 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 2133 | 1 | 21.5 MB | 2026-12-21 |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 41 | 0 | 918 KB | 2026-12-20 |
 | **[dsh-swarm-governor](https://github.com/MonthZifang/dsh-swarm-governor)** | Goal-scoped swarm governor for DeepSeek Har… | JavaScript | 10 | 0 | 187 KB | 2026-12-20 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
 | **[mcc](https://github.com/MonthZifang/mcc)** | — | Python | 110 | 0 | 276 KB | 2026-12-01 |
@@ -142,7 +142,7 @@
 | 1 | **[test](https://github.com/MonthZifang/test)** | 2529 | — |
 | 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 2133 | Python |
 | 3 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
-| 4 | **[analyze](https://github.com/MonthZifang/analyze)** | 41 | Rust |
+| 4 | **[analyze](https://github.com/MonthZifang/analyze)** | 42 | Rust |
 | 5 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
 | 6 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
 | 7 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
@@ -166,8 +166,8 @@
 
 ### 🕒 最近更新
 
+- `2026-12-21` **[analyze](https://github.com/MonthZifang/analyze)** — — 
 - `2026-12-21` **[Quelmara](https://github.com/MonthZifang/Quelmara)** — 新一代的语言 Quelmara 
-- `2026-12-20` **[analyze](https://github.com/MonthZifang/analyze)** — — 
 - `2026-12-20` **[dsh-swarm-governor](https://github.com/MonthZifang/dsh-swarm-governor)** — Goal-scoped swarm governor for DeepSeek Harness: keeps N su… 
 - `2026-12-14` **[Lophine](https://github.com/MonthZifang/Lophine)** — 旨在 Folia 上实现更多生电的内容以及更多的功能 
 - `2026-12-10` **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** — MindustryMCP 
