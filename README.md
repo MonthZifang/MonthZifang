@@ -50,7 +50,7 @@
 
 </div>
 
-> **28** 个仓库（原创 19 · 派生 9）· **4956** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **8**
+> **28** 个仓库（原创 19 · 派生 9）· **4956** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **7**
 
 <div align="center">
 
