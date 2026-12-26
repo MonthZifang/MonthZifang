@@ -50,7 +50,7 @@
 
 </div>
 
-> **28** 个仓库（原创 19 · 派生 9）· **4957** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **7**
+> **28** 个仓库（原创 19 · 派生 9）· **4958** 次提交 · **107** stars · Java / Python / TypeScript / … · 近 30 天活跃 **7**
 
 <div align="center">
 
@@ -101,7 +101,7 @@
 
 | 项目 | 简介 | 语言 | 提交 | Stars | 大小 | 最近更新 |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 43 | 0 | 930 KB | 2026-12-25 |
+| **[analyze](https://github.com/MonthZifang/analyze)** | — | Rust | 44 | 0 | 343 KB | 2026-12-25 |
 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 新一代的语言 Quelmara | Python | 2133 | 1 | 21.5 MB | 2026-12-21 |
 | **[dsh-swarm-governor](https://github.com/MonthZifang/dsh-swarm-governor)** | Goal-scoped swarm governor for DeepSeek Har… | JavaScript | 10 | 0 | 187 KB | 2026-12-20 |
 | **[Mindustry-AIMCP](https://github.com/MonthZifang/Mindustry-AIMCP)** | MindustryMCP | Rust | 5 | 0 | 139 KB | 2026-12-10 |
@@ -142,7 +142,7 @@
 | 1 | **[test](https://github.com/MonthZifang/test)** | 2529 | — |
 | 2 | **[Quelmara](https://github.com/MonthZifang/Quelmara)** | 2133 | Python |
 | 3 | **[mcc](https://github.com/MonthZifang/mcc)** | 110 | Python |
-| 4 | **[analyze](https://github.com/MonthZifang/analyze)** | 43 | Rust |
+| 4 | **[analyze](https://github.com/MonthZifang/analyze)** | 44 | Rust |
 | 5 | **[yueyue](https://github.com/MonthZifang/yueyue)** | 31 | TypeScript |
 | 6 | **[yueyuedao-tech-opwrt](https://github.com/MonthZifang/yueyuedao-tech-opwrt)** | 28 | TypeScript |
 | 7 | **[Mindustry-YF](https://github.com/MonthZifang/Mindustry-YF)** | 20 | Java |
@@ -154,11 +154,11 @@
 
 | 语言 | 仓库数 | 代码体量 |
 | --- | ---: | ---: |
-| Java | 3 | 72.3 MB (62%) |
+| Java | 3 | 72.3 MB (63%) |
 | Python | 3 | 21.9 MB (19%) |
 | TypeScript | 3 | 14.3 MB (12%) |
 | CSS | 1 | 6.2 MB (5%) |
-| Rust | 2 | 1.0 MB (1%) |
+| Rust | 2 | 482 KB (0%) |
 | JavaScript | 1 | 187 KB (0%) |
 | Makefile | 1 | 33 KB (0%) |
 | HTML | 1 | 8 KB (0%) |
